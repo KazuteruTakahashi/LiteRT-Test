@@ -1,0 +1,14 @@
+# このプロジェクト独自の R8（コードの縮小・難読化）のルールをここに書く。
+# AGP は src/main/keepRules にあるルールファイルをすべてまとめて R8 に渡す。
+#
+# 詳しくは次を参照:
+#   https://d.android.com/r/tools/r8/keep-rules
+
+# WebView で JavaScript を使う場合は、次の行のコメントを外し、
+# JavaScript から呼ぶクラスの完全な名前を指定する:
+#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
+#   public *;
+#}
+# LiteRT-LM はネイティブコード（JNI）から呼び出され、ツール機能ではリフレクションも使うため、
+# 名前の変更や削除の対象から外す。
+-keep class com.google.ai.edge.litertlm.** { *; }

@@ -1,0 +1,135 @@
+{
+    "method": "llm",
+    "model": "gemma3-1b-it-int4.litertlm",
+    "modelSizeMb": 557,
+    "loadMs": 493,
+    "indexMs": null,
+    "avgQueryMs": 683,
+    "pssBeforeMb": 51,
+    "pssLoadedMb": 508,
+    "pssPeakMb": 1039,
+    "precision": "0.22",
+    "recall": "0.15",
+    "f1": "0.18",
+    "queries": [
+        {
+            "query": "fruit",
+            "ms": 913,
+            "hit": 0,
+            "picked": [
+                "歯医者の予約を入れる"
+            ],
+            "missed": [
+                "buy apples",
+                "banana smoothie recipe",
+                "grape juice",
+                "kiwi",
+                "りんごを3個買う",
+                "バナナスムージーの作り方"
+            ],
+            "detail": "12\n"
+        },
+        {
+            "query": "drink",
+            "ms": 595,
+            "hit": 0,
+            "picked": [
+                "歯医者の予約を入れる"
+            ],
+            "missed": [
+                "grape juice",
+                "banana smoothie recipe",
+                "バナナスムージーの作り方",
+                "冷蔵庫の牛乳が切れそう"
+            ],
+            "detail": "12\n"
+        },
+        {
+            "query": "meeting",
+            "ms": 698,
+            "hit": 1,
+            "picked": [
+                "buy apples",
+                "team meeting at 3pm",
+                "kiwi",
+                "腕時計のバンドを交換する"
+            ],
+            "missed": [
+                "明日10時から営業会議"
+            ],
+            "detail": "1、2、6、10\n"
+        },
+        {
+            "query": "dentist",
+            "ms": 594,
+            "hit": 1,
+            "picked": [
+                "歯医者の予約を入れる"
+            ],
+            "missed": [],
+            "detail": "12\n"
+        },
+        {
+            "query": "smartwatch",
+            "ms": 860,
+            "hit": 2,
+            "picked": [
+                "冷蔵庫の牛乳が切れそう",
+                "team meeting at 3pm",
+                "banana smoothie recipe",
+                "Apple Watch strap",
+                "りんごを3個買う",
+                "明日10時から営業会議",
+                "バナナスムージーの作り方",
+                "腕時計のバンドを交換する"
+            ],
+            "missed": [],
+            "detail": "11\n2\n3\n4\n7\n8\n9\n10\n"
+        },
+        {
+            "query": "果物",
+            "ms": 593,
+            "hit": 0,
+            "picked": [
+                "歯医者の予約を入れる"
+            ],
+            "missed": [
+                "buy apples",
+                "banana smoothie recipe",
+                "grape juice",
+                "kiwi",
+                "りんごを3個買う",
+                "バナナスムージーの作り方"
+            ],
+            "detail": "12\n"
+        },
+        {
+            "query": "飲み物",
+            "ms": 600,
+            "hit": 0,
+            "picked": [
+                "歯医者の予約を入れる"
+            ],
+            "missed": [
+                "grape juice",
+                "banana smoothie recipe",
+                "バナナスムージーの作り方",
+                "冷蔵庫の牛乳が切れそう"
+            ],
+            "detail": "12\n"
+        },
+        {
+            "query": "打ち合わせ",
+            "ms": 612,
+            "hit": 0,
+            "picked": [
+                "歯医者の予約を入れる"
+            ],
+            "missed": [
+                "team meeting at 3pm",
+                "明日10時から営業会議"
+            ],
+            "detail": "12\n"
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">LiteRT-Test</string>
+    <string name="action_select_model">モデル選択</string>
+    <string name="action_unload_model">アンロード</string>
+
+    <string name="memo_hint">メモを入力</string>
+    <string name="add">追加</string>
+    <string name="search_hint">検索</string>
+    <string name="search_helper">キーボードの検索キーで関連するメモを検索します（埋め込みモデル: 意味検索、LLM: LLM検索）</string>
+
+    <string name="model_not_selected">モデル未選択（右上から選択）</string>
+    <string name="model_importing">モデルをコピー中…</string>
+    <string name="model_importing_percent">モデルをコピー中… %d%%</string>
+    <string name="model_loading">読み込み中: %s</string>
+    <string name="model_ready_embedding">埋め込みモデル: %s</string>
+    <string name="model_indexing">埋め込みモデル: %1$s（ベクトル化中 %2$d/%3$d）</string>
+    <string name="model_ready_llm">LLM: %s</string>
+    <string name="model_failed">読み込み失敗: %s</string>
+
+    <string name="label_all">メモ一覧（%d件）</string>
+    <string name="label_searching">「%s」を検索中…</string>
+    <string name="label_semantic_results">「%1$s」の意味検索結果（%2$d件）</string>
+    <string name="label_llm_results">「%1$s」のLLM検索結果（%2$d件）</string>
+    <string name="label_keyword_results">「%1$s」の部分一致検索結果（%2$d件）</string>
+    <string name="empty_memos">メモはまだありません</string>
+    <string name="empty_results">関連するメモは見つかりませんでした</string>
+    <string name="date_with_similarity">%1$s ・ 類似度 %2$.2f</string>
+
+    <string name="message_import_failed">モデルのコピーに失敗しました: %s</string>
+    <string name="message_not_a_model">LiteRT-LMのモデルファイル（.litertlm）ではありません</string>
+    <string name="message_load_failed">モデルの読み込みに失敗しました: %s</string>
+    <string name="message_unsupported_model_type">このアプリで使えない種類のモデルです（%s）。埋め込みモデル（EmbeddingGemma など）か LLM（Gemma3 など）を選んでください</string>
+    <string name="message_index_failed">メモのベクトル化に失敗しました: %s</string>
+    <string name="message_unloaded">モデルをアンロードしました</string>
+    <string name="message_memo_deleted">メモを削除しました</string>
+    <string name="delete_memo">このメモを削除</string>
+    <string name="message_search_failed">モデルでの検索に失敗したため部分一致で表示しています: %s</string>
+</resources>

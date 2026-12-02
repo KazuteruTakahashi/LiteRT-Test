@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="net.kazuteru.litert_test.presentation.MainActivity">
+    <item
+        android:id="@+id/action_select_model"
+        android:title="@string/action_select_model"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_unload_model"
+        android:title="@string/action_unload_model"
+        android:visible="false"
+        app:showAsAction="ifRoom" />
+</menu>

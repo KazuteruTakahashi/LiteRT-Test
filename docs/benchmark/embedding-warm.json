@@ -1,0 +1,126 @@
+{
+    "method": "embedding",
+    "model": "embeddinggemma-2-740m.litertlm",
+    "modelSizeMb": 462,
+    "loadMs": 143,
+    "indexMs": 590,
+    "avgQueryMs": 40,
+    "pssBeforeMb": 51,
+    "pssLoadedMb": 220,
+    "pssPeakMb": 320,
+    "precision": "0.79",
+    "recall": "0.81",
+    "f1": "0.80",
+    "queries": [
+        {
+            "query": "fruit",
+            "ms": 39,
+            "hit": 5,
+            "picked": [
+                "buy apples",
+                "banana smoothie recipe",
+                "grape juice",
+                "kiwi",
+                "りんごを3個買う"
+            ],
+            "missed": [
+                "バナナスムージーの作り方"
+            ],
+            "detail": "0.804 kiwi, 0.759 grape juice, 0.757 buy apples, 0.735 りんごを3個買う, 0.716 banana smoothie recipe, 0.688 バナナスムージーの作り方, 0.687 冷蔵庫の牛乳が切れそう, 0.645 Apple Watch strap, 0.622 明日10時から営業会議, 0.617 歯医者の予約を入れる, 0.607 腕時計のバンドを交換する, 0.570 team meeting at 3pm"
+        },
+        {
+            "query": "drink",
+            "ms": 43,
+            "hit": 3,
+            "picked": [
+                "banana smoothie recipe",
+                "grape juice",
+                "kiwi",
+                "冷蔵庫の牛乳が切れそう"
+            ],
+            "missed": [
+                "バナナスムージーの作り方"
+            ],
+            "detail": "0.803 grape juice, 0.730 kiwi, 0.719 冷蔵庫の牛乳が切れそう, 0.710 banana smoothie recipe, 0.681 りんごを3個買う, 0.680 バナナスムージーの作り方, 0.672 buy apples, 0.663 明日10時から営業会議, 0.632 Apple Watch strap, 0.628 腕時計のバンドを交換する, 0.624 歯医者の予約を入れる, 0.590 team meeting at 3pm"
+        },
+        {
+            "query": "meeting",
+            "ms": 38,
+            "hit": 2,
+            "picked": [
+                "team meeting at 3pm",
+                "明日10時から営業会議"
+            ],
+            "missed": [],
+            "detail": "0.816 明日10時から営業会議, 0.809 team meeting at 3pm, 0.682 kiwi, 0.661 歯医者の予約を入れる, 0.658 りんごを3個買う, 0.641 grape juice, 0.636 冷蔵庫の牛乳が切れそう, 0.634 buy apples, 0.629 Apple Watch strap, 0.628 腕時計のバンドを交換する, 0.604 banana smoothie recipe, 0.596 バナナスムージーの作り方"
+        },
+        {
+            "query": "dentist",
+            "ms": 38,
+            "hit": 1,
+            "picked": [
+                "歯医者の予約を入れる"
+            ],
+            "missed": [],
+            "detail": "0.807 歯医者の予約を入れる, 0.676 kiwi, 0.633 冷蔵庫の牛乳が切れそう, 0.629 grape juice, 0.627 明日10時から営業会議, 0.626 buy apples, 0.620 腕時計のバンドを交換する, 0.616 りんごを3個買う, 0.606 banana smoothie recipe, 0.572 バナナスムージーの作り方, 0.569 Apple Watch strap, 0.561 team meeting at 3pm"
+        },
+        {
+            "query": "smartwatch",
+            "ms": 38,
+            "hit": 2,
+            "picked": [
+                "Apple Watch strap",
+                "腕時計のバンドを交換する"
+            ],
+            "missed": [],
+            "detail": "0.783 Apple Watch strap, 0.763 腕時計のバンドを交換する, 0.657 kiwi, 0.652 buy apples, 0.650 りんごを3個買う, 0.628 明日10時から営業会議, 0.626 歯医者の予約を入れる, 0.617 grape juice, 0.617 banana smoothie recipe, 0.604 冷蔵庫の牛乳が切れそう, 0.579 team meeting at 3pm, 0.574 バナナスムージーの作り方"
+        },
+        {
+            "query": "果物",
+            "ms": 46,
+            "hit": 5,
+            "picked": [
+                "buy apples",
+                "grape juice",
+                "kiwi",
+                "りんごを3個買う",
+                "バナナスムージーの作り方",
+                "冷蔵庫の牛乳が切れそう"
+            ],
+            "missed": [
+                "banana smoothie recipe"
+            ],
+            "detail": "0.772 kiwi, 0.758 りんごを3個買う, 0.719 buy apples, 0.711 バナナスムージーの作り方, 0.710 grape juice, 0.708 冷蔵庫の牛乳が切れそう, 0.664 banana smoothie recipe, 0.663 明日10時から営業会議, 0.643 歯医者の予約を入れる, 0.635 腕時計のバンドを交換する, 0.619 Apple Watch strap, 0.540 team meeting at 3pm"
+        },
+        {
+            "query": "飲み物",
+            "ms": 42,
+            "hit": 3,
+            "picked": [
+                "grape juice",
+                "kiwi",
+                "りんごを3個買う",
+                "明日10時から営業会議",
+                "バナナスムージーの作り方",
+                "冷蔵庫の牛乳が切れそう"
+            ],
+            "missed": [
+                "banana smoothie recipe"
+            ],
+            "detail": "0.764 grape juice, 0.763 冷蔵庫の牛乳が切れそう, 0.724 りんごを3個買う, 0.723 バナナスムージーの作り方, 0.717 kiwi, 0.705 明日10時から営業会議, 0.679 banana smoothie recipe, 0.668 歯医者の予約を入れる, 0.666 腕時計のバンドを交換する, 0.652 buy apples, 0.602 Apple Watch strap, 0.578 team meeting at 3pm"
+        },
+        {
+            "query": "打ち合わせ",
+            "ms": 38,
+            "hit": 1,
+            "picked": [
+                "りんごを3個買う",
+                "明日10時から営業会議"
+            ],
+            "missed": [
+                "team meeting at 3pm"
+            ],
+            "detail": "0.768 明日10時から営業会議, 0.707 りんごを3個買う, 0.693 歯医者の予約を入れる, 0.686 冷蔵庫の牛乳が切れそう, 0.682 team meeting at 3pm, 0.673 腕時計のバンドを交換する, 0.662 kiwi, 0.647 バナナスムージーの作り方, 0.623 grape juice, 0.623 buy apples, 0.604 Apple Watch strap, 0.587 banana smoothie recipe"
+        }
+    ]
+}
